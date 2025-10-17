@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Sui Vision/Scan Modern Enhancer (React)",
+  "version": "1.0",
+  "description": "使用 React 构建的现代化浮动侧边栏，用于增强 Suivision 和 Suiscan 的浏览体验。",
+  "icons": {
+    "16": "icons/icon.png",
+    "32": "icons/icon.png",
+    "48": "icons/icon.png",
+    "128": "icons/icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.suivision.xyz/*",
+        "*://*.suiscan.xyz/*"
+      ],
+      "css": ["assets/main.css"],
+      "js": ["content.js"]
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["assets/*"],
+      "matches": [
+        "https://suivision.xyz/*",
+        "https://suiscan.xyz/*"
+      ]
+    }
+  ]
+}
